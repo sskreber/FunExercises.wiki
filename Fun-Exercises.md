@@ -11,19 +11,19 @@ https://github.com/sskreber/FunExercises/tree/master/app/src/main/res/layout
 
 __**Screenshots:**__
 
-**Main page - Exercise selection**
+**Main page - Exercise selection:**
 
 ![](https://github.com/sskreber/FunExercises/blob/master/app/src/main/res/drawable/Screenshot%20-%20Exercise%20selection%20page.png)
 
-**ExerciseOneActivity - Exercise 1**
+**ExerciseOneActivity - Exercise 1:**
 
 ![](https://github.com/sskreber/FunExercises/blob/master/app/src/main/res/drawable/Screenshot%20-%20Exercise%201.png)
 
-**ExerciseTwoActivity - Exercise 2**
+**ExerciseTwoActivity - Exercise 2:**
 
 ![](https://github.com/sskreber/FunExercises/blob/master/app/src/main/res/drawable/Screenshot%20-%20Exercise%202.png)
 
-**ExerciseThreeActivity - Exercise 3**
+**ExerciseThreeActivity - Exercise 3:**
 
 ![](https://github.com/sskreber/FunExercises/blob/master/app/src/main/res/drawable/Screenshot%20-%20Exercise%203.png)
 
