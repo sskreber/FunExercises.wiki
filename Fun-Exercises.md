@@ -4,6 +4,8 @@ The focus is not on the functionality of the app, but rather its java files for 
 
 The app employs four activities: the main page for exercise selection, and three corresponding pages dealing with one exercise each.
 
+The java files are here: https://github.com/sskreber/FunExercises/tree/master/app/src/main/java/com/example/android/funexercises 
+
 __**Screenshots:**__
 
 **Main page - Exercise selection**
