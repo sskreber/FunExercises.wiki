@@ -1,6 +1,6 @@
 These three exercises were a coding task in an optional programming language.
-I chose to do what I've been doing the last few months for fun: programming an app as a framework to contain the code.
-The focus is not on the functionality of the app, but rather its java files to solve the tasks (and with a smaller emphasis, on the xml files references there)
+I chose to do what I've been doing for the last few months for fun: programming an app as a framework to contain the code.
+The focus is not on the functionality of the app, but rather its java files for the tasks (and with a smaller emphasis, on the xml files referenced there).
 
 The app employs four activities: the main page for exercise selection, and three corresponding pages dealing with one exercise each.
 
