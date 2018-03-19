@@ -13,7 +13,7 @@ __**Screenshots:**__
 
 **Main page - Exercise selection:**
 
-![](https://github.com/sskreber/FunExercises/blob/master/app/src/main/res/drawable/Screenshot%20-%20Exercise%20selection%20page.png)
+![](https://github.com/sskreber/FunExercises/blob/master/app/src/main/res/drawable/Screenshot%20-%20Exercise%20selection%20page%20(revised).png)
 
 **ExerciseOneActivity - Exercise 1:**
 
